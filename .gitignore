@@ -22,3 +22,5 @@ env/
 .DS_Store
 Thumbs.db
 output.txt
+# Code Runner 临时文件
+tempCodeRunnerFile.py
